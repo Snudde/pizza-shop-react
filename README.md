@@ -1,33 +1,26 @@
-# Pizza Menu Workshop
+# 🍕 Pizza Menu Workshop
 
 En workshop för att öva på **React komponenter**, **props** och **listor**.
 
-## Kom igång
-
-```bash
-npm install
-npm run dev
-```
-
-## Mål
+## 🎯 Mål
 
 Bygg en pizzameny genom att implementera komponenterna i `src/components/`. Header och Footer är redan klara - din uppgift är att bygga resten.
 
-## Komponentstruktur
+## 🏗️ Komponentstruktur
 
 ```
 App
   └── PizzaMenu
-       ├── MenuHeader (klar)
+       ├── MenuHeader ✅
        ├── PizzaCard (en per pizza)
        │    ├── PizzaImage
        │    ├── PizzaInfo
        │    │    └── IngredientList
        │    └── PizzaPrice
-       └── MenuFooter (klar)
+       └── MenuFooter ✅
 ```
 
-## Props-flöde
+## 🔄 Props-flöde
 
 Data flödar **nedåt** genom komponentträdet:
 
@@ -61,7 +54,7 @@ App
                              (ingredients)
 ```
 
-## Datamodell
+## 📦 Datamodell
 
 Varje pizza i `data/pizzas.ts` har följande struktur:
 
@@ -76,7 +69,7 @@ interface Pizza {
 }
 ```
 
-## CSS-klasser
+## 🎨 CSS-klasser
 
 Styling finns redan i `App.css`. Använd dessa klasser:
 
@@ -89,7 +82,7 @@ Styling finns redan i `App.css`. Använd dessa klasser:
 | IngredientList | `ingredient-list` |
 | PizzaPrice | `pizza-price`, `price` |
 
-## Tips
+## 💡 Tips
 
 **Rendera listor**
 ```typescript
@@ -99,13 +92,13 @@ Styling finns redan i `App.css`. Använd dessa klasser:
 ))}
 ```
 
-**Kondtionell rendering**
+**Konditionell rendering**
 ```typescript
 // Visa något endast om villkoret är sant
 {isVegetarian && <span>Vegetarisk</span>}
 ```
 
-## Resurser
+## 📚 Resurser
 
 - [React - Passing Props](https://react.dev/learn/passing-props-to-a-component)
 - [React - Rendering Lists](https://react.dev/learn/rendering-lists)
