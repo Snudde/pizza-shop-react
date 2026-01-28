@@ -71,7 +71,8 @@ interface Pizza {
 
 ## 🎨 CSS-klasser
 
-Styling finns redan i `App.css`. Använd dessa klasser:
+Ni väljer mellan att använda Taiilwind CSS eller en global CSS. 
+Om den senare finns styling finns redan i `App.css`. Använd dessa klasser:
 
 | Komponent | Klass |
 |-----------|-------|
