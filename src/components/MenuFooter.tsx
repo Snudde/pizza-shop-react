@@ -2,7 +2,7 @@ interface MenuFooterProps {
   totalPizzas: number;
 }
 
-function MenuFooter({ totalPizzas }: MenuFooterProps) {
+export default function MenuFooter({ totalPizzas }: MenuFooterProps) {
   return (
     <footer className="menu-footer">
       <p>Vi har {totalPizzas} olika pizzor på vår meny!</p>
@@ -11,4 +11,3 @@ function MenuFooter({ totalPizzas }: MenuFooterProps) {
   );
 }
 
-export default MenuFooter;

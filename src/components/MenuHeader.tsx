@@ -2,7 +2,7 @@ interface MenuHeaderProps {
   name: string;
 }
 
-function MenuHeader({ name }: MenuHeaderProps) {
+export default function MenuHeader({ name }: MenuHeaderProps) {
   return (
     <header className="menu-header">
       <h1>🍕 {name} 🍕</h1>
@@ -11,4 +11,3 @@ function MenuHeader({ name }: MenuHeaderProps) {
   );
 }
 
-export default MenuHeader;

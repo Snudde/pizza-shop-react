@@ -6,7 +6,7 @@ interface PizzaMenuProps {
   restaurantName: string;
 }
 
-function PizzaMenu({ pizzas, restaurantName }: PizzaMenuProps) {
+export default function PizzaMenu({ pizzas, restaurantName }: PizzaMenuProps) {
   // TODO: Implementera komponenten
   // - Rendera MenuHeader med restaurangnamnet
   // - Mappa över pizzas-arrayen och rendera PizzaCard för varje pizza
@@ -14,4 +14,3 @@ function PizzaMenu({ pizzas, restaurantName }: PizzaMenuProps) {
   return null;
 }
 
-export default PizzaMenu;

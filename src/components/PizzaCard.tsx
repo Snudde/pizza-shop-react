@@ -8,7 +8,7 @@ interface PizzaCardProps {
   image: string;
 }
 
-function PizzaCard({ name, ingredients, price, isVegetarian, image }: PizzaCardProps) {
+export default function PizzaCard({ name, ingredients, price, isVegetarian, image }: PizzaCardProps) {
   // TODO: Implementera komponenten
   // - Rendera PizzaImage med image
   // - Rendera PizzaInfo med name, ingredients och isVegetarian
@@ -16,4 +16,3 @@ function PizzaCard({ name, ingredients, price, isVegetarian, image }: PizzaCardP
   return null;
 }
 
-export default PizzaCard;
