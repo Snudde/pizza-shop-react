@@ -2,11 +2,17 @@ interface IngredientListProps {
   ingredients: string[];
 }
 
-export default function IngredientList({ ingredients }: IngredientListProps) {
+function IngredientList({ ingredients }: IngredientListProps) {
   // TODO: Implementera komponenten
   // - Mappa över ingredients-arrayen och rendera varje ingrediens som en <li>
   // - Glöm inte key-propen!
-  return null;
+  return (
+    <ul>
+    {ingredients.map((ingredient, index) => (
+      <li key={index}>{ingredient}</li>
+    ))}
+    </ul>
+  );
 }
 
 export default IngredientList;

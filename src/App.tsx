@@ -4,7 +4,7 @@ import { pizzas } from './data/pizzas'
 
 function App() {
   return (
-    <div className="app">
+    <div className="app w-full flex justify-center items-center bg-emerald-200">
       <PizzaMenu 
         pizzas={pizzas} 
         restaurantName="Mama Mia Pizzeria" 

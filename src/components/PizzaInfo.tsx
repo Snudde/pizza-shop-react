@@ -1,4 +1,5 @@
 // TODO: Importera IngredientList-komponenten
+import IngredientList from "./IngredientList";
 
 interface PizzaInfoProps {
   name: string;
@@ -10,6 +11,13 @@ export default function PizzaInfo({ name, ingredients, isVegetarian }: PizzaInfo
   // TODO: Implementera komponenten
   // - Visa pizzans namn (visa en vegetarisk ikon om isVegetarian är true)
   // - Rendera IngredientList med ingredients-arrayen
-  return null;
+  return (
+    <>
+    <p>{isVegetarian ? "🌿" : ""}</p>
+    <h3 className="text-lg">Name: {name}</h3>
+    <p>Ingredients:</p>
+    <IngredientList ingredients={ingredients}/>
+    </>
+  );
 }
 
