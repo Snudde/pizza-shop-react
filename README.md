@@ -104,3 +104,4 @@ Om den senare finns styling finns redan i `App.css`. Använd dessa klasser:
 - [React - Passing Props](https://react.dev/learn/passing-props-to-a-component)
 - [React - Rendering Lists](https://react.dev/learn/rendering-lists)
 - [React - Conditional Rendering](https://react.dev/learn/conditional-rendering)
+
